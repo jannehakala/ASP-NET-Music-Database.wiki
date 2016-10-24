@@ -6,7 +6,7 @@ Toteutamme Windows-ohjelmointi opintojaksolla tehdylle Music Database -sovelluks
 Työ on suunnattu kaikille musiikista kiinnostuneille. Sovellukseen voidaan kirjautua järjestelmänvalvojana. Uusia käyttäjiä voidaan lisätä ja he pystyvät myös kirjautumaan käyttöliittymään. Kappaletta klikattaessa sovellukseen integroidaan YouTube -video kyseisestä kappaleesta. 
 
 ##Toteutus
-Työ kirjoitetaan C# -kielellä .NET -sovellukseksi Visual Studio 2015 editoria käyttäen. Tietokantana toimii koulun omalla MySQL -palvelimella toimiva CD-tietokanta. Mahdollisesti tietoa voidaan tallentaa sovelluksesta XML-formaatissa palvelimelle. Esimerkiksi omia soittolistoja.
+Työ kirjoitetaan C# -kielellä .NET -sovellukseksi Visual Studio 2015 editoria käyttäen. Tietokantana toimii koulun omalla MySQL -palvelimella toimiva CD-tietokanta. Mahdollisesti tietoa(esim. omia soittolistoja) voidaan tallentaa sovelluksesta XML-formaatissa palvelimelle. Aiomme tutkia myös mahdollisuutta käyttää YouTube -API:a YouTube videon integroimiseen ja mahdollisuuksien rajoissa implementoida paremman ratkaisun.
 
 ##Use case diagram
 [Käyttötapauskaavio](http://student.labranet.jamk.fi/~H3694/cdData/Database.ucase.violet.html)
