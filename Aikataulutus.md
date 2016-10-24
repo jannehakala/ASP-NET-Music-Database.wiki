@@ -13,4 +13,4 @@
 | Genre -sivu| Timo | 1.12.2016 |
 | About -sivu| Janne | 1.12.2016 |
 | Youtube -integraatio | Janne & Timo | 1.12.2016 |
-| | | |
+
