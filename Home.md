@@ -1,1 +1,1 @@
-Welcome to the .NET-Music-Database wiki!
+Tämä wiki sisältää syksyllä 2016 .Net -kurssille toteutettavan Music Database sovelluksen dokumentaation.
