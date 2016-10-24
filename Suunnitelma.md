@@ -2,11 +2,12 @@
 
 ##Kuvaus
 
-Toteutamme tietokannat kurssille tehdylle tietokannalle Wpf-pohjaisen käyttöliittymän, jonka avulla musiikkitietokannan tietoja voi mm. selata, lisätä, hakea ja poistaa. 
-Työ on suunnattu kaikille musiikista kiinnostuineille. Sovellukseen voidaan kirjautua järjestelmänvalvojana. Uusia käyttäjiä voidaan lisätä ja he pystyvät myös kirjautumaan käyttöliittymään. Kappaletta klikattaessa sovellukseen integroidaan Youtube -video kyseisestä kappaleesta. 
+Toteutamme Windows-ohjelmointi opintojaksolla tehdylle Music Database -sovellukselle .NET-pohjaisen käyttöliittymän, jonka avulla musiikkitietokannan tietoja voi mm. selata, lisätä, hakea ja poistaa. 
+Työ on suunnattu kaikille musiikista kiinnostuneille. Sovellukseen voidaan kirjautua järjestelmänvalvojana. Uusia käyttäjiä voidaan lisätä ja he pystyvät myös kirjautumaan käyttöliittymään. Kappaletta klikattaessa sovellukseen integroidaan YouTube -video kyseisestä kappaleesta. 
 
 ##Toteutus
-Työ kirjoitetaan C# -kielellä Wpf -sovellukseksi Visual Studio 2015 editoria käyttämällä. Tietokantana toimii koulun omalla MySQL -palvelimella toimiva CD-tietokanta. Mahdollisesti tietoa voidaan tallentaa sovelluksesta XML-formaatissa. Esimerkiksi omia soittolistoja.
+Työ kirjoitetaan C# -kielellä .NET -sovellukseksi Visual Studio 2015 editoria käyttäen. Tietokantana toimii koulun omalla MySQL -palvelimella toimiva CD-tietokanta. Mahdollisesti tietoa voidaan tallentaa sovelluksesta XML-formaatissa palvelimelle. Esimerkiksi omia soittolistoja.
+
 ##Use case diagram
 [Käyttötapauskaavio](http://student.labranet.jamk.fi/~H3694/cdData/Database.ucase.violet.html)
 
