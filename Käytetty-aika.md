@@ -1,0 +1,1 @@
+Käytetty aika
